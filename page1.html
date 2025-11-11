@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kava | Leading the World to Web-3</title>
+    <link rel="icon" href="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6226336a8447b54da43b4423_Kava-Logomark.svg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+            align-items: center;
+        }
+
+        .navbar li {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar img {
+            height: 30px;
+            width: 30px;
+        }
+
+        #logo {
+            width: 100px;
+            height: auto;
+        }
+
+        .navbar {
+            list-style-type: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar1 {
+            list-style-type: none;
+        }
+
+        #launchapp li {
+            height: 40px;
+            width: 140px;
+            border-radius: 50px;
+            padding: 13px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-self: center;
+            align-self: center;
+            background-image: linear-gradient(to right, orange 50%, rgb(155, 60, 5));
+        }
+
+        nav ul {
+            font-size: 1.2em;
+            font-weight: 600;
+            font-family: sans-serif;
+            color: white;
+        }
+
+        .dropdown {
+            background-color: rgb(37, 37, 37);
+            padding: 10px 30px;
+            line-height: 50px;
+            position: absolute;
+            top: 5vh;
+            font-size: 1.1em;
+            z-index: 20;
+            display: none;
+        }
+
+        .navbar li:nth-child(1):hover .dropdown {
+            display: block;
+        }
+
+        .navbar li:nth-child(3):hover .dropdown {
+            display: block;
+        }
+
+        .navbar li:nth-child(4):hover .dropdown {
+            display: block;
+        }
+
+        #box {
+            background-color: rgb(47, 47, 47);
+            color: white;
+            padding: 30px;
+            width: 35vw;
+            border-top: 2px solid orangered;
+            display: flex;
+            flex-direction: column;
+            justify-self: center;
+            margin: 50px 0 10px 0;
+        }
+
+        #box h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        #box p {
+            font-size: 1.5em;
+        }
+
+        #kava h1 {
+            font-size: 6.2em;
+            font-weight: 800;
+            color: white;
+            text-align: center;
+        }
+
+        #kava span {
+            font-weight: 800;
+            color: rgb(247, 78, 0);
+        }
+
+        #centerpara {
+            color: rgb(185, 185, 185);
+            font-size: 1.8em;
+            font-weight: 600;
+            text-align: center;
+            width:80vw;
+            display: flex;
+            justify-self: center;
+        }
+
+        #tiltarrow img {
+            height: 35px;
+            width: 35px;
+            display: flex;
+            justify-self: end;
+        }
+        .imagebg{
+            height:100vh;
+            width:100vw;
+            background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/64b012c02d93c0ba0d425bb4_rise-middle.jpg);
+            background-size: 1500px 1200px;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .grant a{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+.grant1 a{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+@media (max-width:900px){
+    body{
+        font-size: 12px;
+    }
+    nav {
+            display: flex;
+            flex-direction: column;
+            /* justify-content: space-between;
+            padding: 15px;
+            align-items: center; */
+        }
+        nav ul{
+            margin:10px;
+        }
+        #box {
+            width: 50vw;
+            display: flex;
+            flex-direction: column;
+            justify-self: center;
+        }
+        .imagebg{
+            height: 120vh;
+            background-size: 1500px 1500px;
+            background-repeat: no-repeat;
+            background-position: center;
+            /* background-size: contain; */
+        }
+}
+    </style>
+</head>
+
+<body>
+    <div class="imagebg">
+        <nav>
+            <ul id="logo" class="navbar1">
+                <li><img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/638fac6c5d8e6a09fb1d66b1_Kava-Logotype.svg"
+                        alt=""></li>
+            </ul>
+            <ul class="navbar">
+                <li>Ecosystem <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li>DApps</li>
+                            <li class="grant"><a href="./page1.html">Grants</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>Bridge <img src="./icons8-down-arrow-64.png" alt=""></li>
+                <li>Developer <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li class="grant1"><a href="./page2.html">Docs</a></li>
+                            <li>Block Explorer</li>
+                            <li>Grants</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>About <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li>Roadmap</li>
+                            <li>Blog</li>
+                            <li>Community</li>
+                            <li>Careers</li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+            <ul id="launchapp" class="navbar">
+                <li>Launch App</li>
+            </ul>
+        </nav>
+        <div id="kava">
+            <h1>Kava <span>Rise</span></h1>
+            <p id="centerpara">Accelerating growth across the Cosmos ecosystem and <br> beyond.It's time to rise and
+                build.</p>
+        </div>
+        <div id="box">
+            <h2>developer rewards</h2>
+            <p>Deploy on kava and earn your share of $750M in transparent,on-chain incentives.</p>
+            <div id="tiltarrow"><img src="./icons8-circled-up-right-50.png" alt=""></div>
+        </div>
+    </div>
+</body>
+
+</html>

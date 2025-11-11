@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kava | Leading the World to Web-3</title>
+     <link rel="icon" href="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6226336a8447b54da43b4423_Kava-Logomark.svg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: black;
+            color: white;
+            
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px;
+            align-items: center;
+        }
+
+        .navbar li {
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar img {
+            height: 30px;
+            width: 30px;
+        }
+
+        #logo {
+            width: 100px;
+            height: auto;
+        }
+
+        .navbar {
+            list-style-type: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar1 {
+            list-style-type: none;
+        }
+
+        #launchapp li {
+            height: 40px;
+            width: 140px;
+            border-radius: 50px;
+            padding: 13px;
+            background-image: linear-gradient(to right, orange 50%, rgb(155, 60, 5));
+        }
+
+        nav ul {
+            font-size: 1.2em;
+            font-weight: 600;
+            font-family: sans-serif;
+            color: white;
+        }
+
+        .dropdown {
+            background-color: rgb(37, 37, 37);
+            padding: 10px 30px;
+            line-height: 50px;
+            position: absolute;
+            top: 5vh;
+            font-size: 1.1em;
+            z-index: 20;
+            display: none;
+        }
+
+        .navbar li:nth-child(1):hover .dropdown {
+            display: block;
+        }
+
+        .navbar li:nth-child(3):hover .dropdown {
+            display: block;
+        }
+
+        .navbar li:nth-child(4):hover .dropdown {
+            display: block;
+        }
+
+        .footer {
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 0px 0px 0px;
+            position: relative;
+            top:200px;
+        }
+
+        .footer img {
+            height: 35px;
+            width: 120px;
+        }
+
+        #reference {
+            display: flex;
+            line-height: 30px;
+            gap: 120px;
+        }
+
+        #reference ul {
+            list-style-type: none;
+            font-size: 1.5em;
+        }
+
+        #Copyright p {
+            color: rgb(109, 109, 109);
+            font-size: 1.5em;
+            font-weight: 500;
+            margin: 50px;
+             position: relative;
+            top:200px;
+        }
+
+        .buildon {
+            position: relative;
+            top: 10vh;
+            height: 90vh;
+            width: 100vw;
+            background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63766762935510526d97ee53_Kava-Rise_Wide.jpg);
+            background-size: 900px 400px;
+            background-position: bottom;
+            background-repeat: no-repeat;
+        }
+
+        .buildon h1 {
+            font-size: 6.2em;
+            font-weight: 800;
+            line-height: 100px;
+            text-align: center;
+        }
+
+        .buildon span {
+            color: rgb(255, 95, 3);
+        }
+
+        .buildon p {
+            font-size: 1.8em;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #incentive {
+            height: 50px;
+            width: 200px;
+            background-image: linear-gradient(to right, orange, rgb(255, 98, 0));
+            border: none;
+            border-radius: 50px;
+            font-size: 1.5em;
+            color: white;
+        }
+
+        #resources {
+            height: 50px;
+            width: 200px;
+            border: 2px solid white;
+            border-radius: 50px;
+            font-size: 1.5em;
+            background-color: black;
+            color: white;
+        }
+
+        #buttons {
+            display: flex;
+            justify-self: center;
+            gap: 20px;
+            margin: 50px;
+        }
+
+        .leading h1 {
+            font-size: 3.4em;
+            font-family: sans-serif;
+            font-weight: 800;
+            color: white;
+        }
+
+        .leading {
+            display: flex;
+            justify-content: space-around;
+            position: relative;
+            top: 40px;
+            height: 500px;
+            width: 100vw;
+            background-color: rgb(3, 3, 3);
+        }
+
+        .leading span {
+            color: rgb(255, 106, 0);
+        }
+
+        .leading p {
+            font-size: 1.5em;
+            font-family: sans-serif;
+            font-weight: 600;
+            color: rgb(255, 255, 255);
+            margin: 15px 0;
+            width:50vw;
+            display: flex;
+            justify-self: center;
+        }
+
+        #explore {
+            color: white;
+            background-color: rgb(31, 31, 31);
+            font-size: 1.5em;
+            border: 2px solid white;
+            border-radius: 50px;
+            height: 60px;
+            width: 300px;
+            margin-top: 10px;
+
+        }
+
+        #leading {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .animationgroup img {
+            border: 10px solid rgb(47, 47, 47);
+            border-radius: 50px;
+            margin: 15px;
+        }
+
+        #animationgroup,
+        #animationgroup1,
+        #animationgroup2 {
+            display: flex;
+        }
+
+        .animationgroup {
+            width: 40vw;
+            height: auto;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #animationgroup,
+        #animationgroup2 {
+            animation: slidelogo 12s linear infinite;
+        }
+
+        #animationgroup1 {
+            animation: slidelogo1 12s linear infinite;
+        }
+
+        @keyframes slidelogo {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes slidelogo1 {
+            0% {
+                transform: translateX(-500px);
+            }
+
+            100% {
+                transform: translateX(0px);
+            }
+        }
+
+        .developer {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .developer img {
+            height: 40px;
+            width: 40px;
+        }
+
+        .developer div {
+            height: auto;
+            width: 30vw;
+            background-color: rgb(38, 38, 38);
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .developer h2 {
+            margin: 15px 0 15px 0;
+        }
+
+        .Ethereum img {
+            height: 50px;
+            width: 50px;
+        }
+         .Ethereum2 img {
+            height: 50px;
+            width: 50px;
+        }
+
+        .Ethereum {
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(23, 23, 23);
+            position: relative;
+            top:50px;
+            padding: 80px;
+            background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63769126d4de24568c4ece95_eth-bg.png);
+            background-repeat: no-repeat;
+            background-position: 300px 0px;
+            background-size: 400px 500px;
+            
+        }
+        .Ethereum2 {
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(23, 23, 23);
+            position: relative;
+            top:50px;
+            padding: 80px;
+            background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6376918bd81a9f84101d1371_atom-bg.png);
+            background-repeat: no-repeat;
+            background-position: 300px 0px;
+            background-size: 420px 500px;
+            
+        }
+
+
+        .Ethereum1 {
+            display: flex;
+            gap: 20px;
+            width: 60vw;
+            flex-wrap: wrap;
+        }
+        .Ethereum1 div {
+            height: auto;
+            width: 25vw;
+            background-color: rgb(35, 35, 35);
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+        .Ethereum h1 {
+            font-size: 3.8em;
+            font-weight: 700;
+            width: 20vw;
+            height: 50vh;
+        }
+        .Ethereum2 h1 {
+            font-size: 3.8em;
+            font-weight: 700;
+            width: 20vw;
+            height: 50vh;
+        }
+        .network div{
+           height: auto;
+           width:30vw;
+           background-color:rgb(35, 35, 35);
+           padding: 30px;
+           margin: 10px;
+           border-radius: 15px;
+        }
+        .network{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+        }
+        .network img{
+            height:50px;
+            width: 50px;
+        }
+        .kavanetwork h1{
+            font-size: 4.3em;
+            font-weight: 700;
+            margin: 25px;
+        }
+        .kavanetwork h2{
+            margin: 10px 0;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        .kavanetwork{
+            position: relative;
+            top:100px;
+        }
+        hr{
+            position: relative;
+            top:180px;
+            border: 1px solid rgb(63, 63, 63);
+        }
+        .grant a{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+.grant1 a{
+    font-size: 1.2em;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width:980px){
+    body{
+        font-size: 12px;
+        box-sizing: border-box;
+    }
+    .leading {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            position: relative;
+            top: 40px;
+            height: 500px;
+            width: 100vw;
+            margin-top: 30px;
+            background-color: rgb(3, 3, 3);
+            gap:20px;
+        }
+         .animationgroup {
+            width: 100vw;
+            height: auto;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+         .leading {
+            display: flex;
+            justify-content: space-around;
+            position: relative;
+            top: 40px;
+            height: auto;
+            width: 100vw;
+            background-color: rgb(3, 3, 3);
+        }
+        .leading h1 {
+           text-align: center;
+        }
+        .leading p {
+           text-align: center;
+           width:90vw;
+           display: flex;
+           justify-self: center;
+        }
+        #explore {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            justify-self: center;
+            align-self: center;
+            margin:10px 0;
+        }
+        .developer{
+            display: flex;
+            flex-direction: column;
+            justify-self: center;
+            gap:20px;
+            position: relative;
+            top:50px;
+            margin-top: 150px;
+        }
+        .developer div{
+            width:60vw;
+        }
+        .Ethereum{
+            display: flex;
+            flex-direction: column;
+            width:100vw;
+             background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63769126d4de24568c4ece95_eth-bg.png);
+            background-repeat: no-repeat;
+            background-position: 50vw 0;
+            background-size: 300px 400px;
+        }
+        .Ethereum1{
+            display: flex;
+            /* flex-direction: column; */
+            flex-wrap: wrap;
+            width:100vw;
+        }
+        .Ethereum1 div{
+            width:40vw;
+            height: auto;
+             padding: 20px;
+        }
+        .Ethereum2{
+            display: flex;
+            flex-direction: column;
+            width:100vw;
+              background-image: url(https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6376918bd81a9f84101d1371_atom-bg.png);
+            background-repeat: no-repeat;
+            background-position: 50vw 0;
+            background-size: 300px 380px;
+        }
+        .network div{
+            width:45vw;
+        }
+        .footer{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    justify-content: space-around;
+    padding: 50px 50px;
+}
+#reference{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 50px;
+    gap:30px;
+}
+.leading{
+    position: relative;
+    top:100px;
+}
+#leading p{
+    margin: 20px 0;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    padding: 15px;
+    align-items: center;
+}
+#pagecontent{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+.kavanetwork h1{
+    text-align: center;
+}
+
+}
+    </style>
+</head>
+
+<body>
+    <div class="imagebg" id="pagecontent">
+        <nav>
+            <ul id="logo" class="navbar1">
+                <li><img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/638fac6c5d8e6a09fb1d66b1_Kava-Logotype.svg"
+                        alt=""></li>
+            </ul>
+            <ul class="navbar">
+                <li>Ecosystem <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li>DApps</li>
+                            <li class="grant"><a href="./page1.html">Grants</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li>Bridge <img src="./icons8-down-arrow-64.png" alt=""></li>
+                <li>Developer <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li class="grant1"><a href="./page2.html">Docs</a></li>
+                            <li>Block Explorer</li>
+                            <li>Grants</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+                </li>
+                <li>About <img src="./icons8-down-arrow-64.png" alt="">
+                    <div class="dropdown">
+                        <ul>
+                            <li>Roadmap</li>
+                            <li>Blog</li>
+                            <li>Community</li>
+                            <li>Careers</li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+            <ul id="launchapp" class="navbar">
+                <li>Launch App</li>
+            </ul>
+        </nav>
+
+        <div class="buildon">
+            <h1>Build <br>
+                <span>On Kava</span>
+            </h1>
+            <p>Build. Deploy. Rise. With the Kava Rise $750M incentive fund and <br> unparalleled developer resources.
+            </p>
+            <div id="buttons">
+                <button id="incentive">Incentives</button>
+                <button id="resources">Resources</button>
+            </div>
+        </div>
+
+        <section class="leading">
+            <div id="leading">
+                <h1>Build and Grow<br>
+                    <span>with Kava Rise</span>
+                </h1>
+                <p>The Kava Rise program will reward the top projects on Kava with the $750M developer incentive
+                    program, awarded transparently on-chain based on usage.</p>
+                <button id="explore">Submit Projects</button>
+            </div>
+            <div class="animationgroup">
+                <div id="animationgroup">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b27a12a803fea2d502_Cosmos.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fd69fc18e572f6b752a8b1_Swap.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6375376aff893a732e7802c2_Ethereum.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/637537450dbac25ae49f21b4_Sushi%20Trident.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b2fca2df4f865d7b3a_Chainlink.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b5ff0b2bd66e96eec585_Celer%20Network.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b532a900714ac7a2f8_Binance%20Chain.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b6020b2bd6f16eeec597_USDX.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b6016418194951661ab7_Nervos.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b5ff4ffcbe4e67f34b19_FormationFi.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fd69fbaaf78dc31d693c64_Lend.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b21db8b7652fd91656_Akash.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63753739346f2745dae73449_Curve.svg"
+                        alt="">
+                </div>
+                <div id="animationgroup1"><img
+                        src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fb458115aa2e21d9c5a83e_LEdger.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63753739346f2745dae73449_Curve.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fb402582f61e797e1bd6de_Bitcoin.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b6011e62a8f7582d4b86_Kogefarm.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63753739346f2745dae73449_Curve.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b4e1cc160397e48e7f_Binance.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b2dc38ea502cf2d464_Ethereum.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63753759fc1fcb007b5ceca7_Beefy.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b22108dcdcb78361e9_Trust%20Wallet.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fb458115aa2e21d9c5a83e_LEdger.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fae1b22108dcdcb78361e9_Trust%20Wallet.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6375374e6e3ec30e0932b929_Multichain.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61fb459fb711d520f5975c3e_Certik.svg"
+                        alt="">
+                </div>
+                <div id="animationgroup2">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b3393779ca6d64a12ec4_annex.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33addc4bf5f4ab2050b_Elk.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a65ea18d64dbbfb42_Kanvas.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a39ff1e1f6242ae2c_Router.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a0e9d81e2b1ff64d0_Kavacave.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a0aeae24bfd0f1424_Saddle.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33aa00df5458a1fe173_Metapoly.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33d0e9d814aa5ff64e0_Surfswap.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a962ed750c12f777c_Elfin-Kingdom.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33915fcfe44e50fbd5e_Kdex.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33b3c4abfda6ee9f541_MoonFarm.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33cdbdca4ca24aeee47_Stakerz.svg"
+                        alt="">
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377b33a962ed715c42f7778_Earnmos.svg"
+                        alt="">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div>
+                <h1>Developer Intro to Kava</h1>
+            </div>
+            <div class="developer">
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/622aa6b8307167f900575be7_Kava-Logomark-256.png"
+                        alt="">
+                    <h2>Intro to Kava</h2>
+                    <p>Empowering developers to build for the future of Web3 and next-gen blockchain technologies.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61f9a3748f942b108f7fb105_eth%20co-chain.svg"
+                        alt="">
+                    <h2>EVM Overview</h2>
+                    <p>Learn how to build fast, scalable, and secure dApps on Kava. Kava is EVM compatible.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/61f9a357c457b4caadb3ea94_Cosmos%20co-chain.svg"
+                        alt="">
+                    <h2>SDK Overview</h2>
+                    <p>Use powerful SDK modules to customize your project for specific user requirements.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="Ethereum">
+                <h1>Ethereum <br> Tools & <br> Resources</h1>
+                <div class="Ethereum1">
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dce50fc3aa1787eed9e_MetaMask%201.svg"
+                            alt="">
+                        <h2>MetaMask</h2>
+                        <p>To access Kava EVM,you'll first need to add kava's network configuration in MetaMask.</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dca758c7336294de757_The%20Graph.svg"
+                            alt="">
+                        <h2>The Graph</h2>
+                        <p>The graph nodes provided by kava is only a sandbox.The Graph admin endpoint is made public
+                            for testing.</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dcd9967423e410c11da_Contract%20Verification.svg"
+                            alt="">
+                        <h2>Contract verification</h2>
+                        <p>Once you have deployed your smart contracts,you can verify them on the explorer.</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dca7c79cf53c2170d12_Address%20Converter.svg"
+                            alt="">
+                        <h2>Address Converter</h2>
+                        <p>Covert Kava and 0v addresses with this simple to use tool.</p>
+                    </div>
+                </div>
+                </div>
+            <div class="Ethereum2">
+                <h1>Cosmos Tools <br> & Resources</h1>
+                <div class="Ethereum1">
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dce97560d61b135c773_JavaScript.svg"
+                            alt="">
+                        <h2>JavaScript SDk</h2>
+                        <p>The Kava javaScript SDK allows browsers and node.js clients to interect with Kava.</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dce99674251930c11dc_Building%20Modules.svg"
+                            alt="">
+                        <h2>Building  Modules</h2>
+                        <p>A tutorial for building a module in Kava to show how easy it is to build on top of the Kava ecosystem.</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dcd8a031b5d1b55a71a_Module%20Specs.svg"
+                            alt="">
+                        <h2>Module Specs</h2>
+                        <p>Deep dive into all Kava Module specifications</p>
+                    </div>
+                    <div>
+                        <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63767dcb6cfab60385c8e493_CLI%20Docs.svg"
+                            alt="">
+                        <h2>CLI Docs</h2>
+                        <p>Kava CLI specifications; quick guide,governance,and more.</p>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="kavanetwork">
+            <h1>Kava Network Resources</h1>
+            <div class="network">
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb74cb73f30762a8edbf_Run-Validator-Node-(1).png" alt="">
+                    <h2>Run Validator Node</h2>
+                    <p>A quick start guide on setting up a mainnet validator.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63769089abe61be6a062544b_Auction%20Bot.png" alt="">
+                    <h2>Run Auction Bot</h2>
+                    <p>Client software for a running an auction bot on the kava blockchain.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63769093f5b03257c1db554a_Run%20Sentinel%20Bot.png" alt="">
+                    <h2>Run Sentinel Bot</h2>
+                    <p>Client software for a running Sentinel bot on the kava blockchain.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/63769099c4acf86baba128b9_Run%20Oracle.png" alt="">
+                    <h2>Run Oracle</h2>
+                    <p>Client software for running an oracle on the kava blockchain.Currently tested against kava-testnet-11000.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb746755aea5383d0a8c_FAQ.png" alt="">
+                    <h2>FAQ</h2>
+                    <p>Learn the basics about the kava blockchain.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb745031ad8dcde34373_ETH.png" alt="">
+                    <h2>EVM Explorer</h2>
+                    <p>Explore EVM transactions on Kava.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb747b8b5c2682ab286f_ATOM.png" alt="">
+                    <h2>Cosmos Explorer</h2>
+                    <p>Explore Cosmos transactions on Kava.</p>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb745031ad7492e34376_Github.png" alt="">
+                    <h2>GitHub</h2>
+                </div>
+                <div>
+                    <img src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/6377eb73c73b915f9ea4c596_Discord.png" alt="">
+                    <h2>Discord</h2>
+                </div>
+            </div>
+        </section>
+       <hr>
+        <section>
+            <div class="footer">
+                <div><img
+                        src="https://cdn.prod.website-files.com/61e9c71623b1f0311abcbbbc/638fac6c5d8e6a09fb1d66b1_Kava-Logotype.svg"
+                        alt=""></div>
+                <div id="reference">
+                    <ul>
+                        <li><b>Developers</b></li>
+                        <li>Join Kava Rise</li>
+                        <li>Docs</li>
+                        <li>Github</li>
+                        <li>Discord</li>
+                    </ul>
+                    <ul>
+                        <li><b>Community</b></li>
+                        <li>Twitter</li>
+                        <li>Discord</li>
+                        <li>Telegram</li>
+                        <li>Reddit</li>
+                        <li>News</li>
+                        <li>Newsletter</li>
+                    </ul>
+                    <ul>
+                        <li><b>Other</b></li>
+                        <li>Launch</li>
+                        <li>Roadmap</li>
+                        <li>Strategic Vault</li>
+                        <li>Stats</li>
+                        <li>Audits</li>
+                        <li>Careers</li>
+                        <li>Branding</li>
+                        <li>Terms of Use</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="Copyright">
+                <p>Copyright ©2025, Kava | All Rights Reserved</p>
+            </div>
+        </section>
+
+    </div>
+</body>
+
+</html>
